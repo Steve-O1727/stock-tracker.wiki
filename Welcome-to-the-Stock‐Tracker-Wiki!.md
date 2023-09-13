@@ -1,7 +1,7 @@
 # Why?
 I built this to track stocks outside of platforms online to collate the data I wanted, and color code it for an easy visual to know how I am doing. I have shared it a few times, and it was liked, so sharing it with the world. 
 
-This tracks performance by price and lets one when when earnings dates are coming up. The magic of this table is in the middle, in columns I through M.
+This tracks performance by price and lets users identify when earnings dates are coming up. The magic of this table is in the middle, in columns I through M. In a quick visual glance, a user can see how their portfolio is doing.
 
 ## What it does:
 * The I Column calculates the current price, delayed 15 minutes, according to the market.
@@ -17,7 +17,7 @@ This tracks performance by price and lets one when when earnings dates are comin
 * The M column calculates days to earnings. When this number gets to 5 or less, the field turns red.
 
 ## Columns:
-## How to set this table up for your own needs: What to enter by hand (all color-coded with a yellow background):
+## How to set this table up for the user's own needs: What to enter by hand (all color-coded with a yellow background):
 * The A column cell is to hand-enter the ticker symbol found to watch or track.
 * The B column cell is to hand-enter the date bought or found.
 * The C column cell is to hand-enter the next earnings date. If what is being tracked is a mutual fund or index, then leave this blank.
