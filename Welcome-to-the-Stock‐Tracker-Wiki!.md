@@ -37,4 +37,4 @@ This tracks performance by price and lets users identify when earnings dates are
 * There is a field called "Owned Securities Since Rebalance". This showcases how the portfolio is doing from a dollar gain-and-loss perspective.
 * Then there are, for comparison, the tickers of NASDAQ, Dow Jones, and SPY (for mimicking the S&P).
 
-
+To view this [click here](https://docs.google.com/spreadsheets/d/12YDNTUAKzST3DtnCbjrbXJ_iSKp5a4Im4Gc83XloN6s/edit?usp=sharing).
